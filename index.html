@@ -40,13 +40,14 @@ a { color: var(--azul); }
 /* Selo no canto direito do topo: altura da letra maiúscula do título */
 .selo { position: absolute; top: 1rem; right: 1rem; height: calc(clamp(2.3rem, 6vw, 3.4rem) * .72); width: auto; }
 @media (max-width: 600px) { .selo { top: .6rem; right: .6rem; } }
-.topo .conteudo { padding-top: 3.2rem; padding-bottom: 3rem; text-align: center; }
+.topo .conteudo { padding-top: 2.1rem; padding-bottom: 1.9rem; text-align: center; position: relative; min-height: 144px; padding-left: 200px; padding-right: 100px; }
 .marca { display: inline-flex; align-items: center; gap: .8rem; }
-.marca img { width: 64px; height: 64px; flex: none; object-fit: contain; }
+.marca img { width: 144px; height: 144px; object-fit: contain; border-radius: 50%;
+  position: absolute; left: 28px; top: 50%; transform: translateY(-50%); }
 .topo h1 { color: var(--creme); font-size: clamp(2.3rem, 6vw, 3.4rem); margin: 0; letter-spacing: .02em; }
-.lema { font-size: clamp(1.1rem, 2.6vw, 1.35rem); margin: 1rem auto 0; max-width: 640px; }
+.lema { font-size: clamp(1.1rem, 2.6vw, 1.35rem); margin: .5rem auto 0; max-width: 640px; }
 .citacao { font-family: "Source Serif 4", Georgia, serif; font-style: italic; color: #E9D9A6;
-           margin: 1.4rem 0 0; font-size: 1.05rem; }
+           margin: .6rem 0 0; font-size: 1.05rem; }
 .citacao span { font-style: normal; font-size: .92rem; opacity: .85; }
 
 /* Introdução */
@@ -108,7 +109,9 @@ a { color: var(--azul); }
 @media (max-width: 760px) {
   .cartoes, .pilares { grid-template-columns: 1fr; }
   .topo .conteudo { padding-top: 2.2rem; padding-bottom: 2.2rem; }
-  .marca img { width: 48px; height: 48px; }
+  .topo .conteudo { min-height: 0; padding-left: 16px; padding-right: 16px; }
+  .marca { display: block; }
+  .marca img { position: static; transform: none; width: 110px; height: 110px; display: block; margin: 0 auto .6rem; }
   .comparacao thead { display: none; }
   .comparacao, .comparacao tbody, .comparacao tr, .comparacao th, .comparacao td { display: block; width: 100%; }
   .comparacao tbody th { width: 100%; padding-bottom: .2rem; border-bottom: 0; color: var(--dourado); }
@@ -126,8 +129,8 @@ a { color: var(--azul); }
   <img class="selo" src="mashiach.png" alt="Coroa com a palavra Mashiach em hebraico">
   <div class="conteudo">
     <div class="marca">
-      <img src="favicon.png" alt="" aria-hidden="true">
       <h1>A Mente Essencial</h1>
+      <img src="marca.png" alt="" aria-hidden="true">
     </div>
     <p class="lema">Torá, Filosofia Chabad e o método do Talmud para pensar com clareza e decidir melhor.</p>
     <p class="citacao">“O cérebro governa o coração.” <span>— Tanya, cap. 12</span></p>
