@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A Mente Essencial</title>
 <meta name="description" content="Mentor e Parceiro: dois assistentes de inteligência artificial fundamentados na Torá, na Filosofia Chabad e no método do Talmud.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%231F3A5F'/%3E%3Cpolygon points='32,8 39,32 32,56 25,32' fill='%23F7EFD9'/%3E%3Cpolygon points='32,8 39,32 25,32' fill='%23B8860B'/%3E%3C/svg%3E">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -41,7 +42,7 @@ a { color: var(--azul); }
 @media (max-width: 600px) { .selo { top: .6rem; right: .6rem; } }
 .topo .conteudo { padding-top: 3.2rem; padding-bottom: 3rem; text-align: center; }
 .marca { display: inline-flex; align-items: center; gap: .8rem; }
-.marca svg { width: 64px; height: 64px; flex: none; }
+.marca img { width: 64px; height: 64px; flex: none; object-fit: contain; }
 .topo h1 { color: var(--creme); font-size: clamp(2.3rem, 6vw, 3.4rem); margin: 0; letter-spacing: .02em; }
 .lema { font-size: clamp(1.1rem, 2.6vw, 1.35rem); margin: 1rem auto 0; max-width: 640px; }
 .citacao { font-family: "Source Serif 4", Georgia, serif; font-style: italic; color: #E9D9A6;
@@ -107,7 +108,7 @@ a { color: var(--azul); }
 @media (max-width: 760px) {
   .cartoes, .pilares { grid-template-columns: 1fr; }
   .topo .conteudo { padding-top: 2.2rem; padding-bottom: 2.2rem; }
-  .marca svg { width: 48px; height: 48px; }
+  .marca img { width: 48px; height: 48px; }
   .comparacao thead { display: none; }
   .comparacao, .comparacao tbody, .comparacao tr, .comparacao th, .comparacao td { display: block; width: 100%; }
   .comparacao tbody th { width: 100%; padding-bottom: .2rem; border-bottom: 0; color: var(--dourado); }
@@ -125,12 +126,7 @@ a { color: var(--azul); }
   <img class="selo" src="mashiach.png" alt="Coroa com a palavra Mashiach em hebraico">
   <div class="conteudo">
     <div class="marca">
-      <svg viewBox="0 0 64 64" aria-hidden="true">
-        <circle cx="32" cy="32" r="29" fill="none" stroke="#B8860B" stroke-width="3"/>
-        <polygon points="32,7 39,32 32,57 25,32" fill="#F7EFD9"/>
-        <polygon points="32,7 39,32 25,32" fill="#B8860B"/>
-        <circle cx="32" cy="32" r="3" fill="#1F3A5F"/>
-      </svg>
+      <img src="favicon.png" alt="" aria-hidden="true">
       <h1>A Mente Essencial</h1>
     </div>
     <p class="lema">Torá, Filosofia Chabad e o método do Talmud para pensar com clareza e decidir melhor.</p>
